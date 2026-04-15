@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>UrbanWear Clothing</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+/* NAVBAR */
+.navbar {
+    background: black;
+    padding: 15px;
+    text-align: center;
+}
+.navbar a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-size: 18px;
+}
+.navbar a:hover {
+    color: orange;
+}
+
+/* HEADER WITH BACKGROUND */
+.header {
+    background: url('https://images.unsplash.com/photo-1521335629791-ce4aec67dd53') no-repeat center;
+    background-size: cover;
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+}
+.header h1 {
+    font-size: 50px;
+}
+
+/* PRODUCTS */
+.products {
+    padding: 30px;
+    text-align: center;
+}
+.product {
+    display: inline-block;
+    margin: 20px;
+}
+.product img {
+    width: 200px;
+    height: 250px;
+    border-radius: 10px;
+}
+
+/* LOGIN FORM */
+.login {
+    background: #f2f2f2;
+    padding: 20px;
+    width: 300px;
+    margin: auto;
+    border-radius: 10px;
+}
+.login input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px;
+}
+.login button {
+    padding: 10px;
+    width: 100%;
+    background: black;
+    color: white;
+    border: none;
+}
+
+/* FOOTER */
+.footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+</style>
+
+<script>
+// Simple Login Validation
+function loginCheck() {
+    let user = document.getElementById("username").value;
+    let pass = document.getElementById("password").value;
+
+    if(user === "admin" && pass === "1234") {
+        alert("Login Successful!");
+    } else {
+        alert("Invalid Login!");
+    }
+}
+
+// Add to Cart Button
+function addToCart(item) {
+    alert(item + " added to cart!");
+}
+</script>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <a href="#">Home</a>
+    <a href="#">Men</a>
+    <a href="#">Women</a>
+    <a href="#">Contact</a>
+</div>
+
+<!-- HEADER -->
+<div class="header">
+    <h1>UrbanWear</h1>
+    <p>Style that defines you</p>
+</div>
+
+<!-- PRODUCTS -->
+<div class="products">
+    <h2>Our Collection</h2>
+
+    <div class="product">
+        <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b">
+        <p>T-Shirt</p>
+        <button onclick="addToCart('T-Shirt')">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246">
+        <p>Jacket</p>
+        <button onclick="addToCart('Jacket')">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://images.unsplash.com/photo-1514996937319-344454492b37">
+        <p>Hoodie</p>
+        <button onclick="addToCart('Hoodie')">Add to Cart</button>
+    </div>
+</div>
+
+<!-- LOGIN FORM -->
+<div class="login">
+    <h3>Login</h3>
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="loginCheck()">Login</button>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    <p>© 2026 UrbanWear | All Rights Reserved</p>
+</div>
+
+</body>
+</html>
